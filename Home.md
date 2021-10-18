@@ -20,6 +20,8 @@
   * [Discusión y análisis de resultados experimentales](#discusión-y-análisis-de-resultados-experimentales)
 * [Pruebas y video del proyecto](#pruebas)
 
+<div style="text-align: justify"> 
+
 # **Introducción**
 
 ## **Objetivo del proyecto**
@@ -32,6 +34,7 @@ Los datos a utilizar pertecen al repositorio público de bases de datos https://
 Diseñar e implementar un SGDB funcional y que, mediante las técnicas implementadas, sea eficiente, además de poder mostrarlo en una GUI amigable para los usuarios.
 
 # **Técnicas a usar**
+</div>
 - [Extendible Hash](#extendible-hash)
 - [Sequential File](#sequential-file)
   
