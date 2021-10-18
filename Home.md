@@ -146,13 +146,13 @@ Para obtener los accesos a memoria secundaria dentro de las funciones especifica
 ### Gráficos de comparación
 
 #### Tiempo de ejecución
-<img src="/imagenes/insercion_t.JPG" width="600">
-<img src="/imagenes/busqueda_t.JPG" width="600">
-<img src="/imagenes/busqueda_rt.JPG" width="600">
+<img src="https://github.com/jneirar/Proyecto1BDII/blob/main/imagenes/insercion_t.JPG" width="600">
+<img src="https://github.com/jneirar/Proyecto1BDII/blob/main/imagenes/busqueda_t.JPG" width="600">
+<img src="https://github.com/jneirar/Proyecto1BDII/blob/main/imagenes/busqueda_rt.JPG" width="600">
 
 #### Accesos a memoria secundaria
 
-<img src="/imagenes/accesos_insercion.JPG" width="600">
+<img src="https://github.com/jneirar/Proyecto1BDII/blob/main/imagenes/accesos_insercion.JPG" width="600">
 <img src="https://github.com/jneirar/Proyecto1BDII/blob/main/imagenes/acceso_bregistro.JPG" width="600">
 
 ## Discusión y análisis de resultados experimentales
