@@ -153,7 +153,7 @@ Para obtener los accesos a memoria secundaria dentro de las funciones especifica
 #### Accesos a memoria secundaria
 
 <img src="/imagenes/accesos_insercion.JPG" width="600">
-<img src="/imagenes/acceso_bregistro.JPG" width="600">
+<img src="https://github.com/jneirar/Proyecto1BDII/blob/main/imagenes/acceso_bregistro.JPG" width="600">
 
 ## Discusión y análisis de resultados experimentales
 Los resultados experimentales muestran que entre ambas técnicas de almacenamiento de datos, existen diferencias, algunas significativas, entre sus tiempos de ejecución y cantidad de accesos a memoria secundaria para una cantidad de registros variable.
